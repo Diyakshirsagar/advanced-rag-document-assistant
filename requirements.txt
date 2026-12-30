@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+chromadb
+pypdf
+rank-bm25
+sentence-transformers
+ragas
+google-genai
+openai
+litellm
+pandas
